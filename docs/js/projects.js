@@ -10,10 +10,20 @@
         return Array.prototype.map.call(links, function (link) {
             var name = link.querySelector("h3");
             var tech = link.querySelector("p");
+            var tags = link.querySelectorAll(".project-card__tags span");
+            var technologies = "";
+
+            if (tags && tags.length) {
+                technologies = Array.prototype.map.call(tags, function (tag) {
+                    return tag.textContent.trim();
+                }).join(" / ");
+            } else if (tech) {
+                technologies = tech.textContent.trim();
+            }
 
             return {
                 name: name ? name.textContent.trim() : "",
-                technologies: tech ? tech.textContent.trim() : "",
+                technologies: technologies,
                 github: link.href
             };
         });

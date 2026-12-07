@@ -13,7 +13,8 @@
                 projects: "Projects",
                 skills: "Skills",
                 blog: "Blog",
-                contact: "Contact"
+                contact: "Contact",
+                toggle: "Open navigation menu"
             },
 
             hero: {
@@ -23,7 +24,15 @@
                 description:
                     "Backend developer interested in Linux systems, networking and software engineering.",
                 projects: "View Projects",
-                cv: "Download CV"
+                cv: "Download CV",
+                location: "Qom, Iran",
+                status: "Computer Engineering Student",
+                location_label: "Location",
+                status_label: "Status",
+                focus_label: "Focus",
+                console_label: "Interactive console",
+                console_note: "Try: help, projects, skills, contact",
+                scroll: "Scroll"
             },
 
             terminal: {
@@ -93,6 +102,10 @@
 
             language: {
                 switch: "فارسی"
+            },
+
+            boot: {
+                skip: "Skip"
             }
         },
 
@@ -103,7 +116,8 @@
                 projects: "پروژه‌ها",
                 skills: "مهارت‌ها",
                 blog: "وبلاگ",
-                contact: "تماس"
+                contact: "تماس",
+                toggle: "باز کردن منوی ناوبری"
             },
 
             hero: {
@@ -113,7 +127,15 @@
                 description:
                     "توسعه‌دهنده بک‌اند و علاقه‌مند به سیستم‌های لینوکس، شبکه و مهندسی نرم‌افزار.",
                 projects: "مشاهده پروژه‌ها",
-                cv: "دانلود رزومه"
+                cv: "دانلود رزومه",
+                location: "قم، ایران",
+                status: "دانشجوی مهندسی کامپیوتر",
+                location_label: "موقعیت",
+                status_label: "وضعیت",
+                focus_label: "تمرکز",
+                console_label: "کنسول تعاملی",
+                console_note: "امتحان کنید: help, projects, skills, contact",
+                scroll: "اسکرول"
             },
 
             terminal: {
@@ -183,6 +205,10 @@
 
             language: {
                 switch: "English"
+            },
+
+            boot: {
+                skip: "رد شدن"
             }
         }
     };

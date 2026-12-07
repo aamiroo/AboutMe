@@ -273,6 +273,34 @@
     }
 
 
+    /* ----- hero spotlight ------------------------------------------------- */
+
+    function initHeroSpotlight() {
+        var hero = document.getElementById('hero');
+        if (!hero) return;
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var fine = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+        if (reduce || !fine) return;
+
+        hero.style.setProperty('--mx', '50%');
+        hero.style.setProperty('--my', '30%');
+        hero.classList.add('has-spotlight');
+
+        var raf = null;
+        hero.addEventListener('pointermove', function (e) {
+            if (raf) return;
+            raf = window.requestAnimationFrame(function () {
+                var r = hero.getBoundingClientRect();
+                var x = ((e.clientX - r.left) / r.width) * 100;
+                var y = ((e.clientY - r.top) / r.height) * 100;
+                hero.style.setProperty('--mx', x + '%');
+                hero.style.setProperty('--my', y + '%');
+                raf = null;
+            });
+        });
+    }
+
+
     /* ----- setup ---------------------------------------------------------- */
 
     function init() {
@@ -280,6 +308,7 @@
         initScrollSpy();
         initReveal();
         initHeroTyping();
+        initHeroSpotlight();
 
         window.Portfolio = window.Portfolio || {};
 
