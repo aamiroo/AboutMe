@@ -15,13 +15,12 @@
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-    <meta name="theme-color" content="#0b0f14">
+    <meta name="theme-color" content="#111312">
 
-    <!-- Hacker-style font for the name -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet"
     >
 
@@ -35,23 +34,20 @@
 <body>
 
     <!-- Terminal Boot -->
-    <div id="boot-screen">
+    <div id="boot-screen" role="status" aria-label="Loading">
         <div class="boot-terminal">
-            <div class="boot-line">> initializing amirali.me...</div>
-            <div class="boot-line">> loading profile...</div>
-            <div class="boot-line">> loading projects...</div>
-            <div class="boot-line">> loading skills...</div>
-            <div class="boot-line">> establishing connection...</div>
-            <div class="boot-line success">> access granted.</div>
+            <p class="boot-line">> initializing amirali.me...</p>
+            <p class="boot-line">> loading profile...</p>
+            <p class="boot-line">> loading projects...</p>
+            <p class="boot-line">> establishing connection...</p>
+            <p class="boot-line success">> access granted.</p>
 
-            <div class="boot-welcome">
+            <p class="boot-welcome">
                 Welcome, Amirali<span class="boot-cursor">_</span>
-            </div>
+            </p>
+            <button type="button" class="boot-skip" id="boot-skip" data-i18n="boot.skip">Skip</button>
         </div>
     </div>
-
-    <!-- Matrix Rain -->
-    <canvas id="matrix-canvas"></canvas>
 
 
     <!-- ==================== Header ==================== -->
@@ -131,6 +127,7 @@
                 aria-expanded="false"
                 aria-controls="nav-menu"
                 aria-label="Open navigation menu"
+                data-i18n-aria="nav.toggle"
             >
                 <span></span>
                 <span></span>
@@ -148,122 +145,90 @@
         <!-- ==================== Hero ==================== -->
 
         <section id="hero" aria-labelledby="hero-title">
+            <div class="hero__frame">
+                <div class="hero__intro">
+                    <p class="hero__eyebrow">
+                        <span class="hero__eyebrow-line" aria-hidden="true"></span>
+                        <span data-i18n="hero.greeting">Hi, I'm</span>
+                    </p>
 
-            <div>
+                    <h1 id="hero-title" class="hero__name">
+                        <span class="hero__name-main">Amirali</span>
+                    </h1>
 
-                <p data-i18n="hero.greeting">
-                    Hi, I'm
-                </p>
+                    <div class="hero__role-row">
+                        <p class="hero__role" data-i18n="hero.role">Junior Backend Developer</p>
+                        <p class="hero__stack" id="hero-tech">
+                            <span class="hero__stack-label" aria-hidden="true">stack</span>
+                            <span id="hero-tech-text"></span>
+                            <span class="typing-cursor" aria-hidden="true">_</span>
+                        </p>
+                    </div>
 
-                <h1 id="hero-title" class="hero__name">
-                    Amirali
-                </h1>
+                    <p class="hero__lede" data-i18n="hero.description">
+                        Backend developer interested in Linux systems,
+                        networking and software engineering.
+                    </p>
 
-                <p data-i18n="hero.role">
-                    Junior Backend Developer
-                </p>
+                    <div class="hero__actions">
+                        <a class="hero__btn hero__btn--primary" href="#projects" data-i18n="hero.projects">View Projects</a>
+                        <a class="hero__btn hero__btn--ghost" href="assets/cv.pdf" download data-i18n="hero.cv">Download CV</a>
+                    </div>
 
-                <p id="hero-tech">
-                    <span id="hero-tech-text"></span>
-                    <span class="typing-cursor" aria-hidden="true">_</span>
-                </p>
-
-                <p data-i18n="hero.description">
-                    Backend developer interested in Linux systems,
-                    networking and software engineering.
-                </p>
-
-                <div class="hero__actions">
-
-                    <a href="#projects" data-i18n="hero.projects">
-                        View Projects
-                    </a>
-
-                    <a href="assets/cv.pdf" download data-i18n="hero.cv">
-                        Download CV
-                    </a>
-
+                    <dl class="hero__spec" aria-label="Quick details">
+                        <div class="hero__spec-item">
+                            <dt data-i18n="hero.location_label">Location</dt>
+                            <dd data-i18n="hero.location">Qom, Iran</dd>
+                        </div>
+                        <div class="hero__spec-item">
+                            <dt data-i18n="hero.status_label">Status</dt>
+                            <dd data-i18n="hero.status">Computer Engineering Student</dd>
+                        </div>
+                        <div class="hero__spec-item">
+                            <dt data-i18n="hero.focus_label">Focus</dt>
+                            <dd>Backend / Linux / Networking</dd>
+                        </div>
+                    </dl>
                 </div>
 
+                <div class="hero__console">
+                    <p class="hero__console-label">
+                        <span class="hero__console-index">00</span>
+                        <span data-i18n="hero.console_label">Interactive console</span>
+                    </p>
+
+                    <aside class="terminal" aria-label="Interactive terminal" data-i18n-aria="terminal.label">
+                        <div class="terminal__bar" aria-hidden="true">
+                            <span class="terminal__dot"></span>
+                            <span class="terminal__dot"></span>
+                            <span class="terminal__dot"></span>
+                            <span class="terminal__title">amirali@portfolio — bash</span>
+                        </div>
+
+                        <div class="terminal__output" id="terminal-output" role="log">
+                            <p class="terminal__line">
+                                <span class="terminal__prompt">amirali@portfolio:~$</span>
+                                whoami
+                            </p>
+                            <p class="terminal__line">Junior Backend Developer</p>
+                            <p class="terminal__line">Python / FastAPI / Linux / Networking</p>
+                        </div>
+
+                        <form class="terminal__form" id="terminal-form" autocomplete="off">
+                            <label class="terminal__prompt" for="terminal-input" data-i18n="terminal.prompt">amirali@portfolio:~$</label>
+                            <input class="terminal__input" id="terminal-input" type="text" placeholder="help" aria-label="Enter terminal command" data-i18n-placeholder="terminal.placeholder" spellcheck="false" autocapitalize="off">
+                        </form>
+                    </aside>
+
+                    <p class="hero__console-note" data-i18n="hero.console_note">Try: help, projects, skills, contact</p>
+                </div>
             </div>
 
-
-            <!-- Interactive Terminal -->
-
-            <aside
-                class="terminal"
-                aria-label="Interactive terminal"
-                data-i18n-aria="terminal.label"
-            >
-
-                <div class="terminal__bar" aria-hidden="true">
-                    <span class="terminal__dot"></span>
-                    <span class="terminal__dot"></span>
-                    <span class="terminal__dot"></span>
-
-                    <span class="terminal__title">
-                        amirali@portfolio — bash
-                    </span>
-                </div>
-
-                <div
-                    class="terminal__output"
-                    id="terminal-output"
-                    role="log"
-                >
-
-                    <p class="terminal__line">
-                        <span class="terminal__prompt">
-                            amirali@portfolio:~$
-                        </span>
-                        whoami
-                    </p>
-
-                    <p class="terminal__line">
-                        Junior Backend Developer
-                    </p>
-
-                    <p class="terminal__line">
-                        Python / FastAPI / Linux / Networking
-                    </p>
-
-                </div>
-
-                <form
-                    class="terminal__form"
-                    id="terminal-form"
-                    autocomplete="off"
-                >
-
-                    <label
-                        class="terminal__prompt"
-                        for="terminal-input"
-                        data-i18n="terminal.prompt"
-                    >
-                        amirali@portfolio:~$
-                    </label>
-
-                    <input
-                        class="terminal__input"
-                        id="terminal-input"
-                        type="text"
-                        placeholder="help"
-                        aria-label="Enter terminal command"
-                        data-i18n-placeholder="terminal.placeholder"
-                        spellcheck="false"
-                        autocapitalize="off"
-                    >
-
-                </form>
-
-            </aside>
-
-            <div class="personal-mark" aria-label="Personal symbols" title="Amirali's personal symbols">
-                <span>⌘</span><span>💻</span><span>🎧</span><span>⚙</span>
-            </div>
-
+            <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+                <span class="hero__scroll-line" aria-hidden="true"></span>
+                <span data-i18n="hero.scroll">Scroll</span>
+            </a>
         </section>
-
 
         <!-- ==================== About ==================== -->
 
@@ -335,50 +300,75 @@
         <!-- ==================== Projects ==================== -->
 
         <section id="projects" aria-labelledby="projects-title">
-
             <header class="projects__header">
-                <p>02</p>
-                <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
-                <p data-i18n="projects.subtitle">Selected things I've built and worked on.</p>
-                <div class="projects__controls" aria-label="Project carousel controls">
-                    <button type="button" class="project-nav project-nav--prev" aria-label="Scroll projects left">←</button>
-                    <button type="button" class="project-nav project-nav--next" aria-label="Scroll projects right">→</button>
+                <div>
+                    <p>02</p>
+                    <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+                    <p class="projects__lede" data-i18n="projects.subtitle">Selected things I've built and worked on.</p>
                 </div>
+                <p class="projects__count" aria-hidden="true"><span class="projects__count-current">01</span> / 04</p>
             </header>
 
-            <div class="projects__track" id="projects-track" tabindex="0" aria-label="Horizontally scrollable projects">
-                <article class="project-card project-card--gamestat">
-                    <a href="https://github.com/aamiroo/gamestat" target="_blank" rel="noopener noreferrer" aria-label="View GameStat on GitHub">
-                        <div class="project-card__visual"><span class="project-card__index">01 / SYSTEMS</span><div class="project-visual__screen"><span>GAMESTAT</span><strong>144 <small>FPS</small></strong><i>CPU  ·  GPU  ·  FRAME TIME</i></div></div>
-                        <div class="project-card__body"><div class="project-card__meta"><span>LINUX · PERFORMANCE</span><span>01</span></div><h3>GameStat</h3><p>Real-time gaming performance overlay for monitoring FPS, CPU/GPU usage and temperatures.</p><div class="project-card__tags"><span>Python</span><span>C++</span><span>Linux</span><span>Vulkan / OpenGL</span></div><span class="project-card__link">Explore repository ↗</span></div>
-                    </a>
-                </article>
+            <div class="projects__layout">
+                <div class="projects__index" role="tablist" aria-label="Project list">
+                    <button type="button" class="project-index__item is-active" role="tab" aria-selected="true" aria-controls="project-panel" data-project="0">
+                        <span class="project-index__num">01</span>
+                        <span class="project-index__name">GameStat</span>
+                        <span class="project-index__type">Linux / Performance</span>
+                    </button>
+                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="1">
+                        <span class="project-index__num">02</span>
+                        <span class="project-index__name">Anonymous Chat</span>
+                        <span class="project-index__type">Backend / Messaging</span>
+                    </button>
+                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="2">
+                        <span class="project-index__num">03</span>
+                        <span class="project-index__name">Crypto Trading Terminal</span>
+                        <span class="project-index__type">Real-time Data</span>
+                    </button>
+                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="3">
+                        <span class="project-index__num">04</span>
+                        <span class="project-index__name">SourcesList</span>
+                        <span class="project-index__type">Linux / Tooling</span>
+                    </button>
+                </div>
 
-                <article class="project-card project-card--anonymous">
-                    <a href="https://github.com/aamiroo/Anonymous" target="_blank" rel="noopener noreferrer" aria-label="View Anonymous Messaging Platform on GitHub">
-                        <div class="project-card__visual"><span class="project-card__index">02 / WEB APP</span><div class="project-visual__chat"><span>anonymous message</span><b>••••••••••••••••</b><i>message received</i></div></div>
-                        <div class="project-card__body"><div class="project-card__meta"><span>BACKEND · MESSAGING</span><span>02</span></div><h3>Anonymous Chat</h3><p>An anonymous messaging platform built around a bot-based flow, authentication and backend services.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>SQLAlchemy</span></div><span class="project-card__link">Explore repository ↗</span></div>
-                    </a>
-                </article>
+                <div class="project-panel" id="project-panel" role="tabpanel" aria-live="polite">
+                    <div class="project-panel__visual" id="project-panel-visual">
+                        <span class="project-card__index" id="project-panel-kicker">01 / SYSTEMS</span>
+                        <div class="project-visual__screen" id="project-panel-art">
+                            <span>GAMESTAT</span>
+                            <strong>144 <small>FPS</small></strong>
+                            <i>CPU  ·  GPU  ·  FRAME TIME</i>
+                        </div>
+                    </div>
 
-                <article class="project-card project-card--crypto">
-                    <a href="https://github.com/aamiroo" target="_blank" rel="noopener noreferrer" aria-label="Find crypto terminal project on GitHub profile">
-                        <div class="project-card__visual"><span class="project-card__index">03 / REAL-TIME DATA</span><div class="project-visual__chart"><span>BTC / USDT</span><strong>↗</strong><svg viewBox="0 0 320 100" role="img" aria-label="Decorative market chart"><polyline points="0,78 30,65 55,72 82,40 105,52 132,28 158,45 184,18 210,35 236,12 260,29 290,8 320,16"/></svg><i>LIVE MARKET · WEBSOCKET</i></div></div>
-                        <div class="project-card__body"><div class="project-card__meta"><span>FINTECH · STREAMING</span><span>03</span></div><h3>Crypto Trading Terminal</h3><p>A real-time Bybit market terminal with a Node.js backend, live candle delivery and an interactive charting interface.</p><div class="project-card__tags"><span>Node.js</span><span>WebSocket</span><span>Bybit API</span><span>Lightweight Charts</span></div><span class="project-card__link">View GitHub profile ↗</span></div>
-                    </a>
-                </article>
-
-                <article class="project-card project-card--sources">
-                    <a href="https://github.com/aamiroo/SourcesList" target="_blank" rel="noopener noreferrer" aria-label="View SourcesList on GitHub">
-                        <div class="project-card__visual"><span class="project-card__index">04 / DEVELOPER TOOL</span><div class="project-visual__code"><span>$ apt-source --generate</span><b>deb https://deb.debian.org/debian</b><i>✓ configuration generated</i></div></div>
-                        <div class="project-card__body"><div class="project-card__meta"><span>LINUX · AUTOMATION</span><span>04</span></div><h3>SourcesList</h3><p>A Debian APT sources generator with a FastAPI backend and a lightweight web interface.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>Debian</span><span>REST API</span></div><span class="project-card__link">Explore repository ↗</span></div>
-                    </a>
-                </article>
+                    <div class="project-panel__body">
+                        <div class="project-card__meta">
+                            <span id="project-panel-meta">LINUX · PERFORMANCE</span>
+                            <span id="project-panel-num">01</span>
+                        </div>
+                        <h3 id="project-panel-title">GameStat</h3>
+                        <p id="project-panel-desc">Real-time gaming performance overlay for monitoring FPS, CPU/GPU usage and temperatures.</p>
+                        <div class="project-card__tags" id="project-panel-tags">
+                            <span>Python</span><span>C++</span><span>Linux</span><span>Vulkan / OpenGL</span>
+                        </div>
+                        <a class="project-card__link" id="project-panel-link" href="https://github.com/aamiroo/gamestat" target="_blank" rel="noopener noreferrer">
+                            <span id="project-panel-link-label">Explore repository</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6"/></svg>
+                        </a>
+                    </div>
+                </div>
             </div>
-            <p class="projects__hint" data-i18n="projects.hint">Scroll horizontally to explore projects</p>
 
+            <!-- Hidden semantic project data for terminal/SEO/accessibility -->
+            <div class="projects__data" aria-hidden="true" hidden>
+                <article><a href="https://github.com/aamiroo/gamestat"><h3>GameStat</h3><p>Real-time gaming performance overlay for monitoring FPS, CPU/GPU usage and temperatures.</p><div class="project-card__tags"><span>Python</span><span>C++</span><span>Linux</span><span>Vulkan / OpenGL</span></div></a></article>
+                <article><a href="https://github.com/aamiroo/Anonymous"><h3>Anonymous Chat</h3><p>An anonymous messaging platform built around a bot-based flow, authentication and backend services.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>SQLAlchemy</span></div></a></article>
+                <article><a href="https://github.com/aamiroo"><h3>Crypto Trading Terminal</h3><p>A real-time Bybit market terminal with a Node.js backend, live candle delivery and an interactive charting interface.</p><div class="project-card__tags"><span>Node.js</span><span>WebSocket</span><span>Bybit API</span><span>Lightweight Charts</span></div></a></article>
+                <article><a href="https://github.com/aamiroo/SourcesList"><h3>SourcesList</h3><p>A Debian APT sources generator with a FastAPI backend and a lightweight web interface.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>Debian</span><span>REST API</span></div></a></article>
+            </div>
         </section>
-
 
         <!-- ==================== Skills ==================== -->
 
@@ -747,104 +737,32 @@
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
-    const bootScreen = document.getElementById("boot-screen");
+            const bootScreen = document.getElementById("boot-screen");
+            if (!bootScreen) return;
 
-    if (!bootScreen) return;
+            const skip = document.getElementById("boot-skip");
+            const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const hide = () => {
+                if (bootScreen.classList.contains("hidden")) return;
+                bootScreen.classList.add("hidden");
+                setTimeout(() => bootScreen.remove(), 500);
+            };
 
-    setTimeout(() => {
-        bootScreen.classList.add("hidden");
+            if (skip) skip.addEventListener("click", hide);
+            bootScreen.addEventListener("click", (e) => {
+                if (e.target === bootScreen) hide();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") hide();
+            });
 
-        setTimeout(() => {
-            bootScreen.remove();
-        }, 800);
-
-    }, 3200);
-});
-    </script>
-    
-    <script>
-(() => {
-    const canvas = document.getElementById("matrix-canvas");
-
-    if (!canvas) return;
-
-    const ctx = canvas.getContext("2d");
-
-    const characters =
-        "アァカサタナハマヤャラワガザダバパ" +
-        "0123456789" +
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ" +
-        "<>{}[]/\\|=+-_*";
-
-    let width;
-    let height;
-    let fontSize;
-    let columns;
-    let drops;
-
-    function resize() {
-        width = window.innerWidth;
-        height = window.innerHeight;
-
-        fontSize = width < 600 ? 12 : 15;
-
-        canvas.width = width;
-        canvas.height = height;
-
-        columns = Math.floor(width / fontSize);
-
-        drops = Array.from(
-            { length: columns },
-            () => Math.random() * -50
-        );
-    }
-
-    function draw() {
-        ctx.fillStyle = "rgba(0, 0, 0, 0.055)";
-        ctx.fillRect(0, 0, width, height);
-
-        ctx.font = `${fontSize}px monospace`;
-
-        for (let i = 0; i < columns; i++) {
-            const char =
-                characters[
-                    Math.floor(Math.random() * characters.length)
-                ];
-
-            const x = i * fontSize;
-            const y = drops[i] * fontSize;
-
-            ctx.fillStyle = "rgba(0, 170, 255, 0.75)";
-            ctx.fillText(char, x, y);
-
-            if (y > height && Math.random() > 0.975) {
-                drops[i] = 0;
+            if (reduce) {
+                hide();
+                return;
             }
 
-            drops[i] += 0.65;
-        }
-    }
-
-    resize();
-
-    window.addEventListener("resize", resize);
-
-    let lastFrame = 0;
-    const interval = 1000 / 30;
-
-    function animate(timestamp) {
-        if (timestamp - lastFrame >= interval) {
-            draw();
-            lastFrame = timestamp;
-        }
-
-        requestAnimationFrame(animate);
-    }
-
-    requestAnimationFrame(animate);
-
-})();
-</script>
-
+            setTimeout(hide, 1700);
+        });
+    </script>
 </body>
 </html>
