@@ -1,768 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Amirali - Junior Backend Developer specializing in Python, FastAPI, Linux and Networking."
-    >
-
-    <meta name="author" content="Amirali">
-
-    <title>Amirali | Junior Backend Developer</title>
-
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
-    <meta name="theme-color" content="#111312">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
-
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/animations.css">
-
-    <script src="js/theme.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amirali (aamiroo): backend and Linux developer</title>
+<meta name="description" content="Amirali builds backend services and Linux tools. Selected work includes GameStat, SourcesList, Crypto Market Terminal and HORMUZ COMMAND.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amirali: backend and Linux developer">
+<meta property="og:description" content="Backend services, Linux tools and selected engineering projects by Amirali.">
+<meta property="og:url" content="https://aamiroo.github.io/AboutMe/">
+<meta property="og:image" content="https://aamiroo.github.io/AboutMe/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aamiroo.github.io/AboutMe/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="js/app.js" defer></script>
 </head>
-
 <body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main" dir="ltr"><i></i><i></i><i></i>aamiroo</a>
+  <nav><a href="#work" data-fa="پروژه‌ها">Projects</a><a href="#how" data-fa="اصول">Principles</a><a href="#stack" data-fa="ابزارها">Stack</a><a href="#path" data-fa="مسیر">Path</a></nav>
+  <div class="tools"><button id="lang" type="button">فارسی</button><button id="theme" type="button" aria-label="Switch light or dark theme">◐</button><a class="btn solid small" href="#contact" data-fa="گفت‌وگو">Let's talk</a></div>
+</div></header>
 
-    <!-- Terminal Boot -->
-    <div id="boot-screen" role="status" aria-label="Loading">
-        <div class="boot-terminal">
-            <p class="boot-line">> initializing amirali.me...</p>
-            <p class="boot-line">> loading profile...</p>
-            <p class="boot-line">> loading projects...</p>
-            <p class="boot-line">> establishing connection...</p>
-            <p class="boot-line success">> access granted.</p>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="who" data-fa="امیرعلی · قم">Amirali · Qom, Iran</p>
+    <h1 data-fa="&lt;b&gt;سرویس بک‌اند&lt;/b&gt; و &lt;b&gt;ابزار لینوکسی&lt;/b&gt; می‌سازم.">I build <b>backend services</b> and <b>Linux tools</b>.</h1>
+    <p class="lede" data-fa="دانشجوی ترم سوم مهندسی کامپیوتر. API، ربات، ابزار وب و اورلی عملکرد: از درخواست HTTP تا پروسه‌ی لینوکس.">Third-semester computer engineering student. APIs, bots, web tools and a performance overlay: from the HTTP request down to the Linux process.</p>
+    <div class="actions"><a class="btn solid" href="#contact" data-fa="گفت‌وگو کنیم">Let's talk</a><a class="btn" href="assets/cv.pdf" download data-fa="دانلود رزومه ↓">Download CV ↓</a></div>
+  </div>
+  <figure class="mascot-scene" aria-label="A developer working on a laptop">
+    <div class="scene-grid" aria-hidden="true"></div>
+    <span class="scene-tag tag-top" aria-hidden="true">BUILD / ITERATE</span>
+    <span class="scene-tag tag-side" aria-hidden="true">SYS. 001</span>
+    <span class="scene-orbit orbit-one" aria-hidden="true"></span>
+    <span class="scene-orbit orbit-two" aria-hidden="true"></span>
+    <span class="scene-cube" aria-hidden="true"></span>
+    <span class="scene-dot" aria-hidden="true"></span>
+    <img class="mascot" src="assets/developer-mascot.png" width="1024" height="1024" alt="" fetchpriority="high">
+    <figcaption><span class="live-dot"></span><span data-fa="در حال ساختن، آزمایش و یادگیری">BUILDING · TESTING · LEARNING</span></figcaption>
+  </figure>
+</div>
+<ul class="strip wrap" dir="ltr"><li>Python</li><li>C++</li><li>FastAPI</li><li>Vulkan</li><li>PostgreSQL</li><li>Docker</li><li>Linux</li></ul>
+</section>
 
-            <p class="boot-welcome">
-                Welcome, Amirali<span class="boot-cursor">_</span>
-            </p>
-            <button type="button" class="boot-skip" id="boot-skip" data-i18n="boot.skip">Skip</button>
-        </div>
+<section id="work" class="wrap">
+  <div class="head"><div><p class="eyebrow" data-fa="کارها">Work</p><h2 data-fa="پروژه‌ها و راه‌حل‌ها">Projects and solutions</h2></div><a class="btn" href="https://github.com/aamiroo" target="_blank" rel="noopener" dir="ltr">GitHub ↗</a></div>
+  <div class="project-carousel" dir="ltr" aria-label="Selected projects">
+    <div class="project-viewport" id="project-viewport" tabindex="0" aria-label="Continuously scrolling projects">
+      <div class="projects-track" id="projects-track">
+      <div class="projects project-set"><article class="project"><div class="stage"><div class="window demo" dir="ltr"><div class="bar"><div class="seg" role="group" aria-label="Release"><button type="button" data-rel="trixie" aria-pressed="true">stable</button><button type="button" data-rel="bookworm" aria-pressed="false">oldstable</button></div><div class="seg" role="group" aria-label="Format"><button type="button" data-fmt="deb822" aria-pressed="true">Deb822</button><button type="button" data-fmt="legacy" aria-pressed="false">legacy</button></div></div><pre id="out" tabindex="0"></pre></div></div><div class="meta"><div><h3 data-fa="SourcesList">SourcesList</h3><p data-fa="فایل منابع APT دبیان را با اعتبارسنجی، در قالب legacy و Deb822 می‌سازد. لینک اشتراکی بعد از دو ساعت منقضی می‌شود.">Builds validated Debian APT source files in legacy and Deb822 formats, with shareable links that expire after two hours.</p><div class="pills"><span class="pill on" data-fa="سرویس وب">Web service</span><span class="pill" dir="ltr">FastAPI · PostgreSQL · Docker</span></div></div><a class="round" href="https://github.com/aamiroo/SourcesList" target="_blank" rel="noopener" aria-label="SourcesList on GitHub">↗</a></div></article><article class="project"><div class="stage"><img class="overlay" src="assets/gamestat-overlay.png" width="271" height="188" alt="GameStat overlay showing GPU, CPU, RAM and FPS readings"></div><div class="meta"><div><h3 data-fa="GameStat">GameStat</h3><p data-fa="اورلی بازی در لینوکس برای FPS، زمان فریم، CPU، رم و GPU انویدیا. فرانت &lt;bdi dir=&quot;ltr&quot;&gt;C++&lt;/bdi&gt;، تله‌متری Python و هوک فریم برای Vulkan و OpenGL.">A Linux gaming overlay for FPS, frame time, CPU, RAM and NVIDIA GPU. C++ front end, Python telemetry and native Vulkan and OpenGL frame hooks.</p><div class="pills"><span class="pill on" data-fa="پروژه‌ی تک‌نفره">Solo project</span><span class="pill" dir="ltr">C++17 · Python · Vulkan</span></div></div><a class="round" href="https://github.com/aamiroo/gamestat" target="_blank" rel="noopener" aria-label="GameStat on GitHub">↗</a></div></article><article class="project"><div class="stage"><div class="window chat" aria-hidden="true"><p class="in" dir="auto" data-fa="می‌توانم بدون اسمم چیزی بپرسم؟">Can I ask something without my name on it?</p><p class="reply" dir="auto" data-fa="حتماً، بپرس.">Sure. Go ahead.</p><span class="tiny" data-fa="طرح نمایشی">illustration</span></div></div><div class="meta"><div><h3 data-fa="پیام‌رسان ناشناس ایتا">Eitaa Anonymous Messaging</h3><p data-fa="مینی‌اپی که کاربر در آن پیام ناشناس می‌فرستد و ادمین پاسخ می‌دهد. در حال توسعه: قدم بعدی کنترل دسترسی و تست است.">Mini app where users send anonymous messages and an admin replies. In development: access control and tests come next.</p><div class="pills"><span class="pill on" data-fa="در حال توسعه">In development</span><span class="pill" dir="ltr">FastAPI · SQLite · JWT</span></div></div></div></article><article class="project"><div class="stage"><div class="window chat" aria-hidden="true"><p class="in" dir="ltr">/start</p><p class="reply" dir="rtl">وقتش رسید</p><span class="tiny" dir="ltr">14:10 · Asia/Tehran</span></div></div><div class="meta"><div><h3 data-fa="ربات یادآور تلگرام">Telegram Reminder Bot</h3><p data-fa="برای هر کاربر ثبت‌شده یادآور روزانه می‌فرستد و بعد از راه‌اندازی مجدد کارها را برمی‌گرداند.">Sends each registered user a daily reminder and restores the jobs after a restart.</p><div class="pills"><span class="pill on" data-fa="ربات">Bot</span><span class="pill" dir="ltr">Python · MySQL · pytest</span></div></div><a class="round" href="https://github.com/aamiroo/Telgram_bot" target="_blank" rel="noopener" aria-label="Telegram Reminder Bot on GitHub">↗</a></div></article>
+  <article class="project"><div class="stage crypto-stage"><div class="terminal-window" aria-hidden="true"><div class="terminal-top"><i></i><i></i><i></i><span>MARKET / BTCUSDT</span></div><div class="terminal-stats"><span><small>SELECTED MARKET</small><b>BTC / USDT</b></span><span><small>DATA SOURCE</small><b class="positive">BYBIT SPOT</b></span></div><svg class="market-chart" viewBox="0 0 520 220" role="img" aria-label="Illustrative market chart"><defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a4d" stop-opacity=".32"/><stop offset="1" stop-color="#ff6a4d" stop-opacity="0"/></linearGradient></defs><path d="M0 178 C28 170 38 183 65 150 S103 164 132 126 S171 142 198 103 S236 125 267 87 S304 112 334 68 S371 91 400 49 S450 65 520 18 L520 220 L0 220Z" fill="url(#chart-fill)"/><path d="M0 178 C28 170 38 183 65 150 S103 164 132 126 S171 142 198 103 S236 125 267 87 S304 112 334 68 S371 91 400 49 S450 65 520 18" fill="none" stroke="#ff8065" stroke-width="3" stroke-linecap="round"/></svg><div class="terminal-foot"><span>BYBIT SPOT · WEBSOCKET</span><span>INTERFACE PREVIEW</span></div></div></div><div class="meta"><div><h3 data-fa="ترمینال بازار رمزارز">Crypto Market Terminal</h3><p data-fa="ترمینال تحلیل بازار رمزارز با داده‌های لحظه‌ای Bybit، نمودار کندل، اندیکاتورهای تکنیکال، واچ‌لیست و هشدار قیمت. اجرای سفارش و مدیریت موجودی در این پروژه وجود ندارد.">A real-time Bybit market terminal with candlestick charts, technical indicators, watchlists and price alerts. Analysis only; no order execution or account balances.</p><div class="pills"><span class="pill on">Public repository</span><span class="pill" dir="ltr">Node.js · Next.js · TypeScript · WebSocket</span></div></div><a class="round" href="https://github.com/aamiroo/crypto" target="_blank" rel="noopener" aria-label="Crypto Market Terminal on GitHub">↗</a></div></article>
+  <article class="project"><div class="stage hormuz-stage"><div class="hormuz-panel" aria-hidden="true"><div class="hormuz-head"><span>HORMUZ COMMAND</span><b>LIVE OVERVIEW</b></div><div class="hormuz-map"><svg viewBox="0 0 520 250"><path d="M0 0H520V250H0Z" fill="#171d21"/><path d="M0 0H520L520 74 475 82 438 105 395 96 357 121 320 112 286 139 248 127 208 150 170 139 129 160 92 145 48 169 0 158Z" fill="#343b35"/><path d="M0 250H520V182L480 170 442 185 404 167 365 185 326 164 288 181 246 164 206 185 167 171 129 191 87 176 44 197 0 187Z" fill="#343b35"/><path d="M25 177 C105 155 153 176 220 151 S345 167 493 111" fill="none" stroke="#ff8065" stroke-width="2" stroke-dasharray="5 7"/><g fill="#f4efee" stroke="#ff8065" stroke-width="2"><circle cx="95" cy="164" r="5"/><circle cx="222" cy="151" r="5"/><circle cx="365" cy="147" r="5"/><circle cx="449" cy="125" r="5"/></g><g fill="#ff8065"><path d="M154 100l9 18h-18z"/><path d="M308 81l9 18h-18z"/><path d="M414 202l9 18h-18z"/></g></svg><span class="map-label label-a">PERSIAN GULF</span><span class="map-label label-b">GULF OF OMAN</span></div><div class="hormuz-kpis"><span><small>VESSEL LAYER</small><b>AIS DATA</b></span><span><small>MARKET FEED</small><b>INDICATORS</b></span><span><small>RISK MODEL</small><b>SCORING</b></span></div><div class="terminal-foot"><span>ILLUSTRATIVE DASHBOARD</span><span>NOT LIVE DATA</span></div></div></div><div class="meta"><div><h3 data-fa="هورمز کامند">HORMUZ COMMAND</h3><p data-fa="داشبورد عملیاتی دوزبانه برای پایش تردد دریایی، بازارهای جهانی، اخبار منطقه‌ای و شاخص ریسک؛ با سرور Node.js سفارشی و به‌روزرسانی زنده از طریق WebSocket. امتیاز ریسک ابزار پشتیبان تصمیم است، نه پیش‌بینی.">A bilingual operational dashboard for maritime traffic, global markets, regional news and a transparent risk model, powered by a custom Node.js server and WebSocket updates. Its risk score is a decision-support signal, not a forecast.</p><div class="pills"><span class="pill on">Public repository</span><span class="pill" dir="ltr">Next.js · Node.js · TypeScript · MapLibre</span></div></div><a class="round" href="https://github.com/aamiroo/hormuz_dashboard" target="_blank" rel="noopener" aria-label="HORMUZ COMMAND on GitHub">↗</a></div></article>
+      </div>
+      </div>
     </div>
-
-
-    <!-- ==================== Header ==================== -->
-
-    <header>
-        <nav aria-label="Main navigation">
-
-            <a
-                href="index.html"
-                aria-label="Home"
-                data-i18n-aria="nav.home"
-            >
-                Amirali
-            </a>
-
-            <ul id="nav-menu">
-
-                <li>
-                    <a href="#about" data-i18n="nav.about">About</a>
-                </li>
-
-                <li>
-                    <a href="#projects" data-i18n="nav.projects">Projects</a>
-                </li>
-
-                <li>
-                    <a href="#skills" data-i18n="nav.skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#blog" data-i18n="nav.blog">Blog</a>
-                </li>
-
-                <li>
-                    <a href="#contact" data-i18n="nav.contact">Contact</a>
-                </li>
-
-            </ul>
-
-
-            <!-- Language -->
-
-            <button
-                type="button"
-                id="language-toggle"
-                aria-label="Change language"
-                title="Change language"
-            >
-                <span id="language-label">فارسی</span>
-            </button>
-
-
-            <!-- Theme -->
-
-            <button
-                type="button"
-                id="theme-toggle"
-                aria-label="Enable light mode"
-                title="Enable light mode"
-            >
-                <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
-
-                <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <circle cx="12" cy="12" r="4"/>
-                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-                </svg>
-            </button>
-
-
-            <!-- Mobile navigation -->
-
-            <button
-                type="button"
-                id="nav-toggle"
-                aria-expanded="false"
-                aria-controls="nav-menu"
-                aria-label="Open navigation menu"
-                data-i18n-aria="nav.toggle"
-            >
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-        </nav>
-    </header>
-
-
-    <!-- ==================== Main ==================== -->
-
-    <main>
-
-        <!-- ==================== Hero ==================== -->
-
-        <section id="hero" aria-labelledby="hero-title">
-            <div class="hero__frame">
-                <div class="hero__intro">
-                    <p class="hero__eyebrow">
-                        <span class="hero__eyebrow-line" aria-hidden="true"></span>
-                        <span data-i18n="hero.greeting">Hi, I'm</span>
-                    </p>
-
-                    <h1 id="hero-title" class="hero__name">
-                        <span class="hero__name-main">Amirali</span>
-                    </h1>
-
-                    <div class="hero__role-row">
-                        <p class="hero__role" data-i18n="hero.role">Junior Backend Developer</p>
-                        <p class="hero__stack" id="hero-tech">
-                            <span class="hero__stack-label" aria-hidden="true">stack</span>
-                            <span id="hero-tech-text"></span>
-                            <span class="typing-cursor" aria-hidden="true">_</span>
-                        </p>
-                    </div>
-
-                    <p class="hero__lede" data-i18n="hero.description">
-                        Backend developer interested in Linux systems,
-                        networking and software engineering.
-                    </p>
-
-                    <div class="hero__actions">
-                        <a class="hero__btn hero__btn--primary" href="#projects" data-i18n="hero.projects">View Projects</a>
-                        <a class="hero__btn hero__btn--ghost" href="assets/cv.pdf" download data-i18n="hero.cv">Download CV</a>
-                    </div>
-
-                    <dl class="hero__spec" aria-label="Quick details">
-                        <div class="hero__spec-item">
-                            <dt data-i18n="hero.location_label">Location</dt>
-                            <dd data-i18n="hero.location">Qom, Iran</dd>
-                        </div>
-                        <div class="hero__spec-item">
-                            <dt data-i18n="hero.status_label">Status</dt>
-                            <dd data-i18n="hero.status">Computer Engineering Student</dd>
-                        </div>
-                        <div class="hero__spec-item">
-                            <dt data-i18n="hero.focus_label">Focus</dt>
-                            <dd>Backend / Linux / Networking</dd>
-                        </div>
-                    </dl>
-                </div>
-
-                <div class="hero__console">
-                    <p class="hero__console-label">
-                        <span class="hero__console-index">00</span>
-                        <span data-i18n="hero.console_label">Interactive console</span>
-                    </p>
-
-                    <aside class="terminal" aria-label="Interactive terminal" data-i18n-aria="terminal.label">
-                        <div class="terminal__bar" aria-hidden="true">
-                            <span class="terminal__dot"></span>
-                            <span class="terminal__dot"></span>
-                            <span class="terminal__dot"></span>
-                            <span class="terminal__title">amirali@portfolio — bash</span>
-                        </div>
-
-                        <div class="terminal__output" id="terminal-output" role="log">
-                            <p class="terminal__line">
-                                <span class="terminal__prompt">amirali@portfolio:~$</span>
-                                whoami
-                            </p>
-                            <p class="terminal__line">Junior Backend Developer</p>
-                            <p class="terminal__line">Python / FastAPI / Linux / Networking</p>
-                        </div>
-
-                        <form class="terminal__form" id="terminal-form" autocomplete="off">
-                            <label class="terminal__prompt" for="terminal-input" data-i18n="terminal.prompt">amirali@portfolio:~$</label>
-                            <input class="terminal__input" id="terminal-input" type="text" placeholder="help" aria-label="Enter terminal command" data-i18n-placeholder="terminal.placeholder" spellcheck="false" autocapitalize="off">
-                        </form>
-                    </aside>
-
-                    <p class="hero__console-note" data-i18n="hero.console_note">Try: help, projects, skills, contact</p>
-                </div>
-            </div>
-
-            <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
-                <span class="hero__scroll-line" aria-hidden="true"></span>
-                <span data-i18n="hero.scroll">Scroll</span>
-            </a>
-        </section>
-
-        <!-- ==================== About ==================== -->
-
-        <section id="about" aria-labelledby="about-title">
-
-            <header>
-
-                <p>01</p>
-
-                <h2 id="about-title" data-i18n="about.title">
-                    About Me
-                </h2>
-
-            </header>
-
-
-            <div>
-
-                <p data-i18n="about.text1">
-                    I'm a Junior Backend Developer focused on Backend
-                    Development, Python programming, Linux systems and
-                    Networking.
-                </p>
-
-                <p data-i18n="about.text2">
-                    Alongside my studies, I work on practical projects and
-                    explore API design, software architecture, databases and
-                    software infrastructure.
-                </p>
-
-            </div>
-
-
-            <!-- Education -->
-
-            <article>
-
-                <h3 data-i18n="about.education">
-                    Education
-                </h3>
-
-                <h4 data-i18n="about.degree">
-                    B.Sc. Computer Engineering
-                </h4>
-
-                <p data-i18n="about.university">
-                    Islamic Azad University, Qom Branch
-                </p>
-
-                <p data-i18n="about.student">
-                    Third-semester Computer Engineering student
-                </p>
-
-                <ul>
-
-                    <li>Backend Development</li>
-                    <li>Programming</li>
-                    <li>Linux Systems</li>
-                    <li>Networking</li>
-                    <li>Software Engineering</li>
-
-                </ul>
-
-            </article>
-
-        </section>
-
-
-        <!-- ==================== Projects ==================== -->
-
-        <section id="projects" aria-labelledby="projects-title">
-            <header class="projects__header">
-                <div>
-                    <p>02</p>
-                    <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
-                    <p class="projects__lede" data-i18n="projects.subtitle">Selected things I've built and worked on.</p>
-                </div>
-                <p class="projects__count" aria-hidden="true"><span class="projects__count-current">01</span> / 04</p>
-            </header>
-
-            <div class="projects__layout">
-                <div class="projects__index" role="tablist" aria-label="Project list">
-                    <button type="button" class="project-index__item is-active" role="tab" aria-selected="true" aria-controls="project-panel" data-project="0">
-                        <span class="project-index__num">01</span>
-                        <span class="project-index__name">GameStat</span>
-                        <span class="project-index__type">Linux / Performance</span>
-                    </button>
-                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="1">
-                        <span class="project-index__num">02</span>
-                        <span class="project-index__name">Anonymous Chat</span>
-                        <span class="project-index__type">Backend / Messaging</span>
-                    </button>
-                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="2">
-                        <span class="project-index__num">03</span>
-                        <span class="project-index__name">Crypto Trading Terminal</span>
-                        <span class="project-index__type">Real-time Data</span>
-                    </button>
-                    <button type="button" class="project-index__item" role="tab" aria-selected="false" aria-controls="project-panel" data-project="3">
-                        <span class="project-index__num">04</span>
-                        <span class="project-index__name">SourcesList</span>
-                        <span class="project-index__type">Linux / Tooling</span>
-                    </button>
-                </div>
-
-                <div class="project-panel" id="project-panel" role="tabpanel" aria-live="polite">
-                    <div class="project-panel__visual" id="project-panel-visual">
-                        <span class="project-card__index" id="project-panel-kicker">01 / SYSTEMS</span>
-                        <div class="project-visual__screen" id="project-panel-art">
-                            <span>GAMESTAT</span>
-                            <strong>144 <small>FPS</small></strong>
-                            <i>CPU  ·  GPU  ·  FRAME TIME</i>
-                        </div>
-                    </div>
-
-                    <div class="project-panel__body">
-                        <div class="project-card__meta">
-                            <span id="project-panel-meta">LINUX · PERFORMANCE</span>
-                            <span id="project-panel-num">01</span>
-                        </div>
-                        <h3 id="project-panel-title">GameStat</h3>
-                        <p id="project-panel-desc">Real-time gaming performance overlay for monitoring FPS, CPU/GPU usage and temperatures.</p>
-                        <div class="project-card__tags" id="project-panel-tags">
-                            <span>Python</span><span>C++</span><span>Linux</span><span>Vulkan / OpenGL</span>
-                        </div>
-                        <a class="project-card__link" id="project-panel-link" href="https://github.com/aamiroo/gamestat" target="_blank" rel="noopener noreferrer">
-                            <span id="project-panel-link-label">Explore repository</span>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6"/></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hidden semantic project data for terminal/SEO/accessibility -->
-            <div class="projects__data" aria-hidden="true" hidden>
-                <article><a href="https://github.com/aamiroo/gamestat"><h3>GameStat</h3><p>Real-time gaming performance overlay for monitoring FPS, CPU/GPU usage and temperatures.</p><div class="project-card__tags"><span>Python</span><span>C++</span><span>Linux</span><span>Vulkan / OpenGL</span></div></a></article>
-                <article><a href="https://github.com/aamiroo/Anonymous"><h3>Anonymous Chat</h3><p>An anonymous messaging platform built around a bot-based flow, authentication and backend services.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>SQLAlchemy</span></div></a></article>
-                <article><a href="https://github.com/aamiroo"><h3>Crypto Trading Terminal</h3><p>A real-time Bybit market terminal with a Node.js backend, live candle delivery and an interactive charting interface.</p><div class="project-card__tags"><span>Node.js</span><span>WebSocket</span><span>Bybit API</span><span>Lightweight Charts</span></div></a></article>
-                <article><a href="https://github.com/aamiroo/SourcesList"><h3>SourcesList</h3><p>A Debian APT sources generator with a FastAPI backend and a lightweight web interface.</p><div class="project-card__tags"><span>Python</span><span>FastAPI</span><span>Debian</span><span>REST API</span></div></a></article>
-            </div>
-        </section>
-
-        <!-- ==================== Skills ==================== -->
-
-        <section id="skills" aria-labelledby="skills-title">
-
-            <header>
-
-                <p>03</p>
-
-                <h2 id="skills-title" data-i18n="skills.title">
-                    Skills
-                </h2>
-
-            </header>
-
-
-            <div class="skills__grid">
-
-                <article>
-
-                    <h3>Languages</h3>
-
-                    <ul>
-                        <li>Python</li>
-                        <li>Bash</li>
-                        <li>SQL</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Backend</h3>
-
-                    <ul>
-                        <li>FastAPI</li>
-                        <li>REST API</li>
-                        <li>WebSocket</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Databases</h3>
-
-                    <ul>
-                        <li>SQLite</li>
-                        <li>MySQL</li>
-                        <li>MariaDB</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Systems</h3>
-
-                    <ul>
-                        <li>Linux</li>
-                        <li>Networking</li>
-                        <li>Network Programming</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Tools</h3>
-
-                    <ul>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>uv</li>
-                        <li>pytest</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>DevOps</h3>
-
-                    <ul>
-                        <li>Docker</li>
-                        <li>systemd</li>
-                        <li>Virtualization</li>
-                    </ul>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Concepts</h3>
-
-                    <ul>
-                        <li>API Design</li>
-                        <li>Authentication</li>
-                        <li>Software Architecture</li>
-                    </ul>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== Areas of Interest ==================== -->
-
-        <section id="interests" aria-labelledby="interests-title">
-
-            <header>
-
-                <p>04</p>
-
-                <h2 id="interests-title" data-i18n="interests.title">
-                    Areas of Interest
-                </h2>
-
-            </header>
-
-
-            <ul>
-
-                <li>Backend Engineering</li>
-                <li>Python Development</li>
-                <li>Linux Systems</li>
-                <li>Network Programming</li>
-                <li>API Design</li>
-                <li>Database Systems</li>
-                <li>DevOps &amp; Infrastructure</li>
-                <li>Systems Programming</li>
-                <li>AI-Assisted Software Development</li>
-
-            </ul>
-
-        </section>
-
-
-        <!-- ==================== Blog ==================== -->
-
-        <section id="blog" aria-labelledby="blog-title">
-
-            <header>
-
-                <p>05</p>
-
-                <h2 id="blog-title" data-i18n="blog.title">
-                    Technical Blog
-                </h2>
-
-                <p data-i18n="blog.description">
-                    Notes, experiences and articles about Backend,
-                    Linux, Networking and Software Development.
-                </p>
-
-            </header>
-
-
-            <article>
-
-                <h3 data-i18n="blog.coming">
-                    Technical posts coming soon
-                </h3>
-
-                <p data-i18n="blog.text">
-                    Technical notes and experiences will be published here.
-                </p>
-
-                <a href="blog.html" data-i18n="blog.button">
-                    View Blog
-                </a>
-
-            </article>
-
-        </section>
-
-
-        <!-- ==================== Contact ==================== -->
-
-        <section id="contact" aria-labelledby="contact-title">
-
-            <header>
-
-                <p>06</p>
-
-                <h2 id="contact-title" data-i18n="contact.title">
-                    Contact Me
-                </h2>
-
-            </header>
-
-
-            <address class="contact__links">
-
-                <!-- Email -->
-
-                <p>
-
-                    <a
-                        href="mailto:a.a.drv73358@gmail.com"
-                        aria-label="Email"
-                        title="Email"
-                        data-i18n-title="contact.email"
-                    >
-
-                        <svg
-                            class="contact__icon"
-                            viewBox="0 0 24 24"
-                            aria-hidden="true"
-                        >
-                            <path d="M3 5h18v14H3z"/>
-                            <path d="m3 6 9 7 9-7"/>
-                        </svg>
-
-                        <span class="sr-only">Email</span>
-
-                    </a>
-
-                </p>
-
-
-                <!-- GitHub -->
-
-                <p>
-
-                    <a
-                        href="https://github.com/aamiroo"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="GitHub"
-                        title="GitHub"
-                    >
-
-                        <svg
-                            class="contact__icon"
-                            viewBox="0 0 24 24"
-                            aria-hidden="true"
-                        >
-                            <path d="M12 .7a11.3 11.3 0 0 0-3.58 22c.57.1.78-.25.78-.55v-2.16c-3.17.69-3.84-1.34-3.84-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.67 1.25 3.32.96.1-.74.4-1.25.73-1.54-2.53-.29-5.19-1.27-5.19-5.64 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.11 3.02.73.8 1.18 1.82 1.18 3.07 0 4.38-2.67 5.35-5.21 5.63.41.36.78 1.08.78 2.18v3.23c0 .3.2.65.79.54A11.3 11.3 0 0 0 12 .7Z"/>
-                        </svg>
-
-                        <span class="sr-only">GitHub</span>
-
-                    </a>
-
-                </p>
-
-
-                <!-- Telegram -->
-
-                <p>
-
-                    <a
-                        href="https://t.me/a_drv_7"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Telegram"
-                        title="Telegram"
-                    >
-
-                        <svg
-                            class="contact__icon"
-                            viewBox="0 0 24 24"
-                            aria-hidden="true"
-                        >
-                            <path d="M21.5 3.5 18.2 20c-.25 1.16-.9 1.45-1.82.9l-5-3.68-2.41 2.32c-.27.27-.5.5-1.03.5l.37-5.1 9.28-8.38c.4-.37-.09-.57-.62-.2L5.5 13.67.55 12.12c-1.08-.34-1.1-1.08.23-1.58L20.1 3.08c.9-.34 1.68.2 1.4.42Z"/>
-                        </svg>
-
-                        <span class="sr-only">Telegram</span>
-
-                    </a>
-
-                </p>
-
-
-                <!-- Instagram -->
-
-                <p>
-
-                    <a
-                        href="https://www.instagram.com/a_drv_7"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Instagram"
-                        title="Instagram"
-                    >
-
-                        <svg
-                            class="contact__icon"
-                            viewBox="0 0 24 24"
-                            aria-hidden="true"
-                        >
-                            <rect x="3" y="3" width="18" height="18" rx="5"/>
-                            <circle cx="12" cy="12" r="4"/>
-                            <circle cx="17.3" cy="6.7" r="1"/>
-                        </svg>
-
-                        <span class="sr-only">Instagram</span>
-
-                    </a>
-
-                </p>
-
-
-                <!-- Location -->
-
-                <p>
-
-                    <span
-                        aria-label="Location: Qom, Iran"
-                        title="Qom, Iran"
-                    >
-
-                        <svg
-                            class="contact__icon"
-                            viewBox="0 0 24 24"
-                            aria-hidden="true"
-                        >
-                            <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/>
-                            <circle cx="12" cy="9" r="2.5"/>
-                        </svg>
-
-                        <span class="sr-only">
-                            Qom, Iran
-                        </span>
-
-                    </span>
-
-                </p>
-
-            </address>
-
-        </section>
-
-    </main>
-
-
-    <!-- ==================== Footer ==================== -->
-
-    <footer>
-
-        <p data-i18n="footer.copyright">
-            &copy; 2026 Amirali. All rights reserved.
-        </p>
-
-        <p data-i18n="footer.built">
-            Built with HTML, CSS &amp; JavaScript.
-        </p>
-
-    </footer>
-
-
-    <script defer src="js/i18n.js"></script>
-    <script defer src="js/projects.js"></script>
-    <script defer src="js/project-carousel.js"></script>
-    <script defer src="js/terminal.js"></script>
-    <script defer src="js/main.js"></script>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const bootScreen = document.getElementById("boot-screen");
-            if (!bootScreen) return;
-
-            const skip = document.getElementById("boot-skip");
-            const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            const hide = () => {
-                if (bootScreen.classList.contains("hidden")) return;
-                bootScreen.classList.add("hidden");
-                setTimeout(() => bootScreen.remove(), 500);
-            };
-
-            if (skip) skip.addEventListener("click", hide);
-            bootScreen.addEventListener("click", (e) => {
-                if (e.target === bootScreen) hide();
-            });
-            document.addEventListener("keydown", (e) => {
-                if (e.key === "Escape") hide();
-            });
-
-            if (reduce) {
-                hide();
-                return;
-            }
-
-            setTimeout(hide, 1700);
-        });
-    </script>
+  </div>
+</section>
+
+<section id="how" class="wrap">
+  <div class="head"><div><p class="eyebrow" data-fa="اصول">Principles</p><h2 data-fa="سعی می‌کنم این‌طور بسازم">How I try to build</h2></div></div>
+  <div class="bento"><article class="tile wide"><div class="status" dir="ltr"><span class="ok">generator ● up</span><span class="down">database ● down</span></div><div><h3 data-fa="خرابی محدود بماند">Fail in small pieces</h3><p data-fa="SourcesList: اگر دیتابیس قطع شود تولید فایل کار می‌کند و فقط اشتراک‌گذاری خطا می‌دهد.">SourcesList: if the database is down, generating still works. Only sharing returns an error.</p></div></article><article class="tile "><div class="big" dir="ltr">↻</div><div><h3 data-fa="بعد از راه‌اندازی مجدد ادامه بده">Survive a restart</h3><p data-fa="ربات یادآور: کاربران در MySQL هستند و کارهای روزانه هنگام اجرا دوباره زمان‌بندی می‌شوند.">Reminder bot: users live in MySQL, so daily jobs are scheduled again when it starts.</p></div></article><article class="tile "><div class="big" dir="ltr">✓</div><div><h3 data-fa="آنچه می‌سازم تست شود">Test what I ship</h3><p data-fa="تست خودکار در SourcesList، GameStat و ربات یادآور.">Automated tests in SourcesList, GameStat and the reminder bot.</p></div></article><article class="tile wide"><ol class="flow" dir="ltr"><li>game</li><li>hook</li><li>unix socket</li><li>analyzer</li></ol><div><h3 data-fa="مزاحم نباشم">Stay out of the way</h3><p data-fa="GameStat: هوک‌های داخل بازی فقط دیتاگرام کوچک می‌فرستند و منتظر گیرنده نمی‌مانند.">GameStat: hooks inside the game only send small datagrams and never wait for the collector.</p></div></article></div>
+</section>
+
+<section id="stack" class="wrap">
+  <div class="head"><div><p class="eyebrow" data-fa="ابزارها">Stack</p><h2 data-fa="ابزارها و جایی که استفاده‌شان کرده‌ام">Tools, and where I used them</h2></div></div>
+  <table>
+    <tr><th scope="row"><span data-fa="زبان‌ها">Languages</span></th><td dir="ltr">Python, C++17, JavaScript</td><td dir="ltr">GameStat, SourcesList, Anonymous, Telegram bot</td></tr>
+    <tr><th scope="row"><span data-fa="بک‌اند">Backend</span></th><td dir="ltr">FastAPI, Pydantic, SQLAlchemy</td><td dir="ltr">SourcesList, Anonymous</td></tr>
+    <tr><th scope="row"><span data-fa="داده">Data</span></th><td dir="ltr">PostgreSQL, Alembic, SQLite, MySQL</td><td dir="ltr">SourcesList, Anonymous, Telegram bot</td></tr>
+    <tr><th scope="row"><span data-fa="سیستم">Systems</span></th><td dir="ltr">Vulkan layer, LD_PRELOAD, Unix sockets</td><td dir="ltr">GameStat</td></tr>
+    <tr><th scope="row"><span data-fa="تحویل و تست">Delivery</span></th><td dir="ltr">Docker Compose, GitHub Actions, CMake, pytest</td><td dir="ltr">GameStat, SourcesList, Telegram bot</td></tr>
+  </table>
+</section>
+
+<section id="path" class="wrap">
+  <div class="head center"><div><p class="eyebrow" data-fa="مسیر">Path</p><h2 data-fa="آنچه در ۲۰۲۶ ساختم">What I built in 2026</h2></div></div>
+  <div class="path">
+    <aside class="about">
+      <p class="quote" data-fa="دوست دارم بدانم زیر API چه می‌گذرد: فریم چطور نمایش داده می‌شود، دو پروسه چطور حرف می‌زنند و سرویس چرا با دیتابیسش از کار می‌افتد.">I like knowing what happens under the API: how a frame is presented, how two processes talk, why a service fails with its database.</p>
+      <p data-fa="الان Go، شبکه و مدیریت سرور یاد می‌گیرم. آماده‌ی کارآموزی و موقعیت جونیور بک‌اند هستم.">Now learning Go, networking and server administration. Open to internships and junior backend roles.</p>
+      <p class="tiny" data-fa="کارشناسی مهندسی کامپیوتر، دانشگاه آزاد اسلامی واحد قم">B.Sc. Computer Engineering, Islamic Azad University, Qom Branch</p>
+    </aside>
+    <ol class="timeline"><li><time data-fa="مرداد ۱۴۰۵">Jul 2026</time><h3 dir="auto">SourcesList</h3><p data-fa="اولین سرویس وب: اعتبارسنجی و دو فرمت خروجی، بعدتر PostgreSQL و Docker.">First web service: validation, two output formats, later PostgreSQL and Docker.</p></li><li><time data-fa="مرداد ۱۴۰۵">Aug 2026</time><h3 dir="auto">Telegram Reminder Bot</h3><p data-fa="کارهای زمان‌بندی‌شده، MySQL و اولین تست خودکار.">Scheduled jobs, MySQL and a first automated test.</p></li><li><time data-fa="شهریور ۱۴۰۵">Sep 2026</time><h3 dir="auto">Eitaa Anonymous Messaging</h3><p data-fa="API، اعتبارسنجی ورود و کنسول ادمین.">An API, sign-in validation and an admin console.</p></li><li><time data-fa="آبان ۱۴۰۵">Oct 2026</time><h3 dir="auto">GameStat</h3><p data-fa="ورود به سطح سیستم: &lt;bdi dir=&quot;ltr&quot;&gt;C++&lt;/bdi&gt;، Vulkan و ارتباط بین پروسه‌ها.">Down to the system level: C++, Vulkan and inter-process messaging.</p></li></ol>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="cta">
+    <h2 data-fa="بیا چیزی بسازیم که دوام بیاورد.">Let's build something that holds up.</h2>
+    <a class="mail" dir="ltr" href="mailto:a.a.drv73358@gmail.com">a.a.drv73358@gmail.com</a>
+    <div class="actions"><button class="btn solid" id="copy" type="button" data-fa="کپی ایمیل">Copy email</button><a class="btn" href="https://t.me/a_drv_7" target="_blank" rel="noopener">Telegram</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap row" dir="ltr"><span>© 2026 Amirali</span><span><a href="https://github.com/aamiroo">GitHub</a><a href="https://t.me/a_drv_7">Telegram</a><a href="https://www.instagram.com/a_drv_7">Instagram</a></span></div>
+  <div class="giant" dir="ltr" aria-hidden="true">AAMIROO</div>
+</footer>
 </body>
 </html>

@@ -1,34 +1,16 @@
-# Amirali — Personal Portfolio
+# aamiroo portfolio
 
-A modern personal portfolio website built to showcase my background, skills, projects, and experience as a junior backend developer.
+Plain HTML, CSS and JavaScript. GitHub Pages serves the `docs/` folder. No build step.
 
-The website focuses on a clean **dark / hacker-inspired design**, subtle animations, and a developer-oriented interface.
+## Features
+- Bilingual English/Persian content with RTL support and light/dark themes.
+- A custom 3D developer mascot with a subtle floating animation (disabled for reduced-motion preferences).
+- Six featured projects in the original staggered two-column layout, shown in a seamless, slow vertical loop inside the projects section. Mouse-wheel and keyboard input can nudge the loop; there are no play/pause controls. Reduced-motion preferences disable the automatic movement.
 
-## ✨ Features
+## Editing
+- Text: `docs/index.html`. English is the element content, Persian is its `data-fa` attribute.
+- Colours: the variables at the top of `docs/css/style.css`.
+- CV: edit `cv.typ`, then `typst compile cv.typ docs/assets/cv.pdf`.
+- Preview: `python3 -m http.server -d docs`
 
-* 🌐 English / Persian language support
-* 💻 Hacker-style developer aesthetic
-* ⌨️ Typing and terminal-inspired animations
-* 👨‍💻 About Me section
-* 🛠️ Skills and technology stack
-* 📂 Projects showcase
-* 📄 Resume / CV
-* 📬 Contact section
-* 🔗 GitHub and social links
-* 📱 Responsive design for desktop and mobile
-* 🌙 Dark-themed interface
-* ⚡ Smooth animations and interactive UI
-
-## 🧰 Tech Stack
-
-* HTML5
-* CSS3
-* JavaScript
-
-## 📬 Contact
-
-You can find my contact information and social links directly on the portfolio website.
-
----
-
-Built with ❤️ and a lot of code by **Amirali**.
+Fonts (Inter Tight, JetBrains Mono, Vazirmatn; SIL Open Font License) are self-hosted.
